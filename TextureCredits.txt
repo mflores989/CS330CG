@@ -1,0 +1,29 @@
+CS 330 - Final Project
+Texture Credits
+
+Orange Fabric Texture 
+
+Title: Caban
+Source: Poly Haven
+URL: https://polyhaven.com/a/caban
+Licence: Creative Commons CC0
+Purpose: Texturing Bingo's body, head, ears, arms, and legs. 
+
+Cream Fabric Texture
+
+Title: Curly Teddy Natural
+Source: Poly Haven
+URL: https://polyhaven.com/a/curly_teddy_natural
+Licence: Creative Commons CC0
+Purpose: Texturing Bingo's belly, muzzle, paws, and feet.
+
+Licensing Information
+
+https://polyhaven.com/licence
+
+Shelf Wood Texture
+Title: Weathered Planks
+Source: Poly Haven
+URL: https://polyhaven.com/a/weathered_planks
+Licence: Creative Commons CC0
+Purpose: Texturing the shelf.
